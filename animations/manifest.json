@@ -1,17 +1,23 @@
 {
-    "version":  8,
-    "animations":  [
-                       {
-                           "name":  "1119",
-                           "url":  "https://raw.githubusercontent.com/Dr3sh/desgraciamon-assets/main/animations/1119.mp4",
-                           "hash":  "2481a2a3f5724bfbc3ceb9c09ba222dd29949fdcc98222c320ca1843f33d6452",
-                           "sizeBytes":  48520201
-                       },
-                       {
-                           "name":  "d3animated",
-                           "url":  "https://raw.githubusercontent.com/Dr3sh/desgraciamon-assets/main/animations/d3animated.apng",
-                           "hash":  "a65ef7c0ea182f4e013a0feffcf978876330ffe866e92742dd1c468218bce70b",
-                           "sizeBytes":  7335265
-                       }
-                   ]
+  "version": 9,
+  "animations": [
+    {
+      "name": "1119",
+      "url": "https://raw.githubusercontent.com/Dr3sh/desgraciamon-assets/main/animations/1119.mp4",
+      "hash": "2481a2a3f5724bfbc3ceb9c09ba222dd29949fdcc98222c320ca1843f33d6452",
+      "sizeBytes": 48520201
+    },
+    {
+      "name": "d3animated",
+      "url": "https://raw.githubusercontent.com/Dr3sh/desgraciamon-assets/main/animations/d3animated.apng",
+      "hash": "a65ef7c0ea182f4e013a0feffcf978876330ffe866e92742dd1c468218bce70b",
+      "sizeBytes": 7335265
+    },
+    {
+      "name": "intro",
+      "url": "https://raw.githubusercontent.com/Dr3sh/desgraciamon-assets/main/animations/intro.apng",
+      "hash": "2e55794e510838844710874fab07d4aaa1ac207658b6632d124fc283fca72281",
+      "sizeBytes": 10989781
+    }
+  ]
 }
